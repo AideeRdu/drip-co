@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Pastry">
+  <rect width="200" height="200" fill="#111"/>
+  <g fill="none" stroke="#d9a845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 105c0-30 20-50 45-50s45 20 45 50z"/>
+    <path d="M70 75c6 6 6 18 0 24M100 62v38M130 75c-6 6-6 18 0 24"/>
+    <path d="M60 105l10 55h60l10-55"/>
+    <path d="M85 110l3 45M115 110l-3 45"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Hot coffee cup">
+  <rect width="200" height="200" fill="#111"/>
+  <g fill="none" stroke="#d9a845" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 40c-8 10 8 18 0 28M100 34c-8 10 8 18 0 28M120 40c-8 10 8 18 0 28"/>
+    <path d="M50 85h100v35a45 45 0 0 1-45 45h-10a45 45 0 0 1-45-45z"/>
+    <path d="M150 95h10a18 18 0 0 1 0 36h-14"/>
+    <path d="M40 175h120"/>
+  </g>
+</svg>

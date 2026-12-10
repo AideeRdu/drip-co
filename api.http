@@ -1,0 +1,71 @@
+### Drip Co. API examples
+### Open in VS Code with the "REST Client" extension and click "Send Request" above each block.
+### Change @base to your Render URL to hit the live app.
+
+@base = http://localhost:5000/api
+
+### Health check
+GET {{base}}/health
+
+### Weather + drink of the day (external API)
+GET {{base}}/weather
+
+### List the menu
+GET {{base}}/menu
+
+### Filter by category
+GET {{base}}/menu?category=espresso
+
+### One item
+GET {{base}}/menu/1
+
+### Log in as admin (sets the cookie for the requests below)
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{ "email": "admin@dripco.com", "password": "dripco-admin" }
+
+### Create a menu item  → 201
+POST {{base}}/menu
+Content-Type: application/json
+
+{ "name": "Peppermint Mocha", "description": "Seasonal mocha with peppermint.", "category": "espresso", "price": 5.95 }
+
+### Update a menu item  → 200   (change the id to the one returned above)
+PUT {{base}}/menu/12
+Content-Type: application/json
+
+{ "name": "Peppermint Mocha", "description": "Now with dark chocolate.", "category": "espresso", "price": 6.25, "isAvailable": true }
+
+### Delete a menu item  → 204
+DELETE {{base}}/menu/12
+
+### Validation error  → 400
+POST {{base}}/menu
+Content-Type: application/json
+
+{ "name": "x", "category": "soda", "price": -1 }
+
+### Place an order  → 201
+POST {{base}}/orders
+Content-Type: application/json
+
+{ "items": [{ "menuItemId": 1, "quantity": 2 }, { "menuItemId": 9, "quantity": 1 }], "notes": "Oat milk" }
+
+### List orders
+GET {{base}}/orders
+
+### Change order status (admin)  → 200
+PUT {{base}}/orders/1
+Content-Type: application/json
+
+{ "status": "ready" }
+
+### Delete an order  → 204
+DELETE {{base}}/orders/1
+
+### Log out
+POST {{base}}/auth/logout
+
+### Now protected routes return 401
+GET {{base}}/orders
